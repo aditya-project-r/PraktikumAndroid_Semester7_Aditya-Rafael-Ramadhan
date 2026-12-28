@@ -1,0 +1,30 @@
+{
+    "error": false,
+    "message": "Berhasil Ambil Data",
+    "posts": [
+        {
+            "id": 1,
+            "sumbergambar": "https://mirzayogy.github.io/assets/image/08.jpeg",
+            "Judul": "Luar Masjid Nabawi",
+            "keterangan": "Pemandangan Hotel Di Luar Masjid Nabawi"
+        },
+        {
+            "id": 2,
+            "sumbergambar": "https://mirzayogy.github.io/assets/image/02.jpeg",
+            "Judul": "Senja Masjid Nabawi",
+            "keterangan": "Masjid Nabawi Ketika Senja Melanda"
+        },
+        {
+            "id": 3,
+            "sumbergambar": "https://mirzayogy.github.io/assets/image/09.jpeg",
+            "Judul": "Masjid Nabawi Pagi",
+            "keterangan": "Pemandangan Masjid Nabawi Di Pagi Hari"
+        },
+        {
+            "id": 4,
+            "sumbergambar": "https://mirzayogy.github.io/assets/image/03.jpeg",
+            "Judul": "Payung Senja",
+            "keterangan": "Payung Masjid Nabawi Yang Sedang Tertutup"
+        }
+    ]
+}
